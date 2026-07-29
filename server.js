@@ -17,6 +17,11 @@ const PORT = process.env.PORT || 5000;
 app.use(cors());
 app.use(express.json());
 
+// Base Route (Fixes "Cannot GET /")
+app.get('/', (req, res) => {
+  res.json({ message: 'Auth Demo API is running successfully' });
+});
+
 // Routes
 app.use('/auth', authRoutes);
 app.use('/api', apiRoutes);
@@ -36,5 +41,5 @@ app.use((err, req, res, next) => {
 
 // Start server
 app.listen(PORT, () => {
-  console.log(`[v0] Auth server running on http://localhost:${PORT}`);
+  console.log(`[v0] Auth server running on port ${PORT}`);
 });
