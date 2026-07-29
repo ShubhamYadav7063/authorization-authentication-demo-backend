@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "$2b$10$bL797EfjpPX1qSQ/VxwtfuAouvNBIAY4241VFlh6Qy8wd9ChsI9te",
+    "role": "Employee"
+  },
+  {
+    "id": 2,
+    "name": "Jane Demo",
+    "email": "jane@example.com",
+    "password": "$2b$10$SAFANCNbVhDq6yfB8DHYmO0r0LrWILL7URJod/Ov6ucIgM.GuT6Gi",
+    "role": "Employee"
+  },
+  {
+    "id": 3,
+    "name": "Admin User",
+    "email": "admin@demo.com",
+    "password": "$2b$10$51Vunt4kIEqEUhnwkSrd6etIOiEKeGbfHL7xwjWnkbfU6b9rK5276",
+    "role": "Employee"
+  },
+  {
+    "id": 4,
+    "name": "demo",
+    "email": "demo@example.com",
+    "password": "$2b$10$qCPtuWmxVD88uC9g4L0xFOE6Pg2VcdG1dsZ38S4Rbdv3gbYPt7HCS",
+    "role": "Employee"
+  },
+  {
+    "id": 5,
+    "name": "demo",
+    "email": "demo1@example.com",
+    "password": "$2b$10$JPbCt.Qi9DCam.37tlvk4eYkA07Yprkf2f2DHkxVrsd3hyWlyP9uq",
+    "role": "Manager"
+  },
+  {
+    "id": 6,
+    "name": "Test Manager",
+    "email": "testmgr@example.com",
+    "password": "$2b$10$MF82PTB1lonin11pfpiROugBByfRrvyk0Entf9ws.fjNQoVkfGzWe",
+    "role": "Manager"
+  },
+  {
+    "id": 7,
+    "name": "Test Admin",
+    "email": "testadmin@example.com",
+    "password": "$2b$10$uPcreIwDt9RbCy5TJg9Niu.HhZ9dFss3.j9FYyndygDavfYRZ/P2W",
+    "role": "Admin"
+  },
+  {
+    "id": 8,
+    "name": "demo",
+    "email": "demo@gmail.com",
+    "password": "$2b$10$l/SZgdD1YpI6fJNqGwqjjuAOOfDhXB0PTqD.dV.38xG0Z7BWDIx8i",
+    "role": "Employee"
+  },
+  {
+    "id": 9,
+    "name": "demo",
+    "email": "demo1@gmail.com",
+    "password": "$2b$10$VKE3MGAZb5VblGGcV3kjiuBlmh.VlyXQx6abxam4e0SfJMu8MLKr.",
+    "role": "Employee"
+  },
+  {
+    "id": 10,
+    "name": "Emp Test",
+    "email": "emp2@test.com",
+    "password": "$2b$10$5yHVZf0m7PhJUwNDVaA85OV6Qj1hOqbNcX2.oKa2sOOsOPnCLFaTu",
+    "role": "Employee"
+  },
+  {
+    "id": 11,
+    "name": "Mgr Test",
+    "email": "mgr2@test.com",
+    "password": "$2b$10$x4cE3n9zifCK.Oboydu5HOls88xiArhG2WgIwLvnGokoANMVepGxa",
+    "role": "Manager"
+  },
+  {
+    "id": 12,
+    "name": "Adm Test",
+    "email": "adm2@test.com",
+    "password": "$2b$10$hqkYZBu8vQD6CH.EpWgPmuX91ZdGG1/ldTRBbvBxOiTk9qZ.bNbB6",
+    "role": "Admin"
+  },
+  {
+    "id": 13,
+    "name": "demo",
+    "email": "demo2@gmail.com",
+    "password": "$2b$10$VPaoHeK8vH6RHnAOeBJBJ.SfnjoXQQgjNHdQpaQ7/uRdij0mex7de",
+    "role": "Manager"
+  },
+  {
+    "id": 14,
+    "name": "demo",
+    "email": "demo3@gmail.com",
+    "password": "$2b$10$x8GqKWrIdqnv..g.wOBag.nHg.Prpy66ZOWZ2br8NU..YeYogLM7e",
+    "role": "Manager"
+  }
+]
